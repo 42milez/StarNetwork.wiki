@@ -1,0 +1,2 @@
+### Development
+- IDE Configuration (CLion)

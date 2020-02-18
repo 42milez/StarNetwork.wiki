@@ -6,7 +6,7 @@
 
 Start CLion and open the project. Go to Clion -> Preferences -> Build, Execution, Deployment -> Toolchains. Add a new toolchain named Docker, set it to Remote Host, and configure the credentials pressing the Gear icon to the right of the field (Host: localhost, Port: 22, User name: root, Authentication Type: Password, Password: root). Then click Apply.
 
-![Toolchain](wiki/images/remote-debugging-with-clion/001.png)
+![Toolchain](images/remote-debugging-with-clion/001.png)
 
 Go to Clion -> Preferences -> Build, Execution, Deployment -> CMake. Add a new profile and name it Debug-Remote. Set the toolchain to our previously created Docker toolchain. Then click Apply.
 

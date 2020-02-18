@@ -1,2 +1,2 @@
 ### Development
-- [IDE Configuration (CLion)](https://github.com/42milez/p2p-techdemo/wiki/IDE-Configuration-(CLion))
+- [Remote Debugging with CLion](https://github.com/42milez/p2p-techdemo/wiki/Remote-Debugging-with-CLion)

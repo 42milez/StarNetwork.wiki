@@ -19,3 +19,12 @@ Go to Clion -> Preferences -> Build, Execution, Deployment -> Deployment. Select
 Go to the Mappings tab and set your local project directory to be mapped to a directory in the container. Click Apply, then OK.
 
 ![Mappings](images/remote-debugging-with-clion/004.png)
+
+# Notes
+
+if you run into the error below, you can try the [workround](https://youtrack.jetbrains.com/issue/CPP-14168?_ga=2.95955039.270405141.1584977605-1487513931.1581428034).
+
+```
+Cannot read /path/to/TargetDirectories.txt
+Cannot read CMake dependency information from /path/to/Makefile.cmake
+```

@@ -1,6 +1,6 @@
 # 1. Start Container
 
-`docker-compose up -d dev_server`
+`docker-compose -f docker-compose.dev.yml up -d dev-server`
 
 # 2. Configure CLion
 
